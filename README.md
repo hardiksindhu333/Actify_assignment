@@ -54,6 +54,8 @@ npm run build
 
 This is a static Vite single-page application. Import `https://github.com/hardiksindhu333/Actify_assignment` into Vercel and use the repository root as the project root. Vercel is configured to run `npm run build`, publish `dist`, and serve the app entry point for SPA routes. Node.js 24.x is specified in `package.json`.
 
+Deployment URL: [Actify Business](https://actifyassignment-hardik7.vercel.app/). The URL currently redirects unauthenticated visitors to Vercel sign-in, so the deployed app UI and interactions could not be verified publicly. Adjust Vercel Deployment Protection or grant access to allow public verification.
+
 The app currently uses fictional in-memory Redux data only; records added, edited, or deleted are not persisted across reloads. Connect a backend and database before using it for real business records.
 
 ## State and table behavior
