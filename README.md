@@ -50,6 +50,12 @@ npm run build
 
 `npm run test:watch` runs Vitest in watch mode. `npm run lint` runs Oxlint.
 
+## Deploy to Vercel
+
+This is a static Vite single-page application. Import `https://github.com/hardiksindhu333/Actify_assignment` into Vercel and use the repository root as the project root. Vercel is configured to run `npm run build`, publish `dist`, and serve the app entry point for SPA routes. Node.js 24.x is specified in `package.json`.
+
+The app currently uses fictional in-memory Redux data only; records added, edited, or deleted are not persisted across reloads. Connect a backend and database before using it for real business records.
+
 ## State and table behavior
 
 The Redux Toolkit `accounts` slice is the single source of truth for all records. Typed selectors provide the account list and active/inactive totals; add, update, and delete actions update it immutably through `createSlice`. Search, sort, and pagination state is local to the dashboard table. TanStack Table applies filtering and sorting before pagination, with a fixed page size of 10; changing search returns the table to page one.
@@ -62,4 +68,4 @@ _Screenshots will be added here._
 
 ## Repository
 
-GitHub repository: _add repository URL_
+GitHub repository: https://github.com/hardiksindhu333/Actify_assignment
